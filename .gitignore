@@ -1,0 +1,11 @@
+# Ignore everything by default
+*
+
+# Keep directory traversal enabled so exceptions below can work
+!*/
+
+# Track Python source files
+!*.py
+
+# Track this file
+!.gitignore
